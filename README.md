@@ -37,7 +37,7 @@ NOTE:
 - **Internationalization**: Utilities for i18n and formatting.
 - **SVG & UI**: SVG sprite helpers, repeat pipe, trackBy helpers, and more.
 
-> **See the [full documentation](https://ngxtension.netlify.app/) for a complete list and usage examples.**
+> **See the [full documentation](https://ngxtension.dev) for a complete list and usage examples.**
 
 ---
 
