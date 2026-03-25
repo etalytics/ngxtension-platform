@@ -14,6 +14,17 @@ A modern collection of utilities for [Angular](https://angular.dev) – signals,
 
 ---
 
+## etalytics README
+
+At the moment this fork just hold one patch:
+- [fix usage of NgxCVG together with the `[formField]` directive in signal forms](https://github.com/ngxtension/ngxtension-platform/issues/654)
+
+NOTE:
+- create patched TGZ with `pnpm run package && (cd dist/libs/ngxtension; pnpm pack; mv ngxtension-*-etalytics.tgz ../../..)`
+- see added script "eta:package" in `package.json`
+
+---
+
 ## ✨ Features & Utilities
 
 - **Signal Utilities**: Advanced computed, derived, and async signals, signal history, lazy signals, and more.
@@ -182,5 +193,3 @@ This project follows the [all-contributors](https://github.com/all-contributors/
 ## License
 
 MIT
-
-
