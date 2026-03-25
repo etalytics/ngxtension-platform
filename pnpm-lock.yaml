@@ -18,8 +18,8 @@ importers:
         specifier: 19.2.9
         version: 19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2)
       '@angular/compiler':
-        specifier: 19.2.9
-        version: 19.2.9
+        specifier: 19.2.20
+        version: 19.2.20
       '@angular/core':
         specifier: 19.2.9
         version: 19.2.9(rxjs@7.8.2)(zone.js@0.14.7)
@@ -31,7 +31,7 @@ importers:
         version: 19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))
       '@angular/platform-browser-dynamic':
         specifier: 19.2.9
-        version: 19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.9)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))
+        version: 19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.20)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))
       '@angular/router':
         specifier: 19.2.9
         version: 19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(rxjs@7.8.2)
@@ -53,7 +53,7 @@ importers:
     devDependencies:
       '@angular-devkit/build-angular':
         specifier: 19.2.16
-        version: 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
+        version: 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
       '@angular-devkit/core':
         specifier: 19.2.16
         version: 19.2.16
@@ -74,13 +74,13 @@ importers:
         version: 19.2.16(@types/node@20.14.2)
       '@angular/compiler-cli':
         specifier: 19.2.9
-        version: 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+        version: 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       '@angular/language-service':
         specifier: 19.2.9
         version: 19.2.9
       '@nx/angular':
         specifier: 20.1.4
-        version: 20.1.4(73jugj3amgxqdwu72epmtjgnwi)
+        version: 20.1.4(dxy4mbmryskj7is7qgmby7223q)
       '@nx/cypress':
         specifier: 20.1.4
         version: 20.1.4(@babel/traverse@7.28.4)(@swc-node/register@1.10.9(@swc/core@1.7.26(@swc/helpers@0.5.11))(@swc/types@0.1.12)(typescript@5.5.4))(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(@zkochan/js-yaml@0.0.7)(cypress@13.15.0)(eslint@9.12.0(jiti@1.21.6))(nx@20.1.4(@swc-node/register@1.10.9(@swc/core@1.7.26(@swc/helpers@0.5.11))(@swc/types@0.1.12)(typescript@5.5.4))(@swc/core@1.7.26(@swc/helpers@0.5.11)))(typescript@5.5.4)
@@ -164,7 +164,7 @@ importers:
         version: 29.7.0
       jest-preset-angular:
         specifier: 14.2.4
-        version: 14.2.4(je5zex4w52jb6dm4zzg5zmtwcy)
+        version: 14.2.4(7mxmggv6yue2keovveeiw2rbr4)
       jsonc-eslint-parser:
         specifier: ^2.4.0
         version: 2.4.0
@@ -173,7 +173,7 @@ importers:
         version: 15.2.10
       ng-packagr:
         specifier: 18.2.1
-        version: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
+        version: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
       nx:
         specifier: 20.1.4
         version: 20.1.4(@swc-node/register@1.10.9(@swc/core@1.7.26(@swc/helpers@0.5.11))(@swc/types@0.1.12)(typescript@5.5.4))(@swc/core@1.7.26(@swc/helpers@0.5.11))
@@ -409,8 +409,8 @@ packages:
       '@angular/compiler': 19.2.9
       typescript: '>=5.5 <5.9'
 
-  '@angular/compiler@19.2.9':
-    resolution: {integrity: sha512-K6wtAsJhQeD2OjoupV03gWHBqnqhEP9llzFzlnQoXAAZzM1eIT/KAtQEdNY75NO+BESKxaXvQBAU16Tg/1I6uw==}
+  '@angular/compiler@19.2.20':
+    resolution: {integrity: sha512-LvjE8W58EACgTFaAoqmNe7FRsbvoQ0GvCB/rmm6AEMWx/0W/JBvWkQTrOQlwpoeYOHcMZRGdmPcZoUDwU3JySQ==}
     engines: {node: ^18.19.1 || ^20.11.1 || >=22.0.0}
 
   '@angular/core@19.2.9':
@@ -5777,11 +5777,12 @@ packages:
 
   glob@10.4.5:
     resolution: {integrity: sha512-7Bv8RF0k6xjo7d4A/PxYLbUCfb6c+Vpd2/mB2yRDlew7Jb5hEXiCD9ibfO7wpk8i4sevK6DFny9h7EYbM3/sHg==}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
     hasBin: true
 
   glob@7.2.3:
     resolution: {integrity: sha512-nFR0zLpU2YCaRxwoCJvL6UvCH2JFyFVIvwTLsIf21AuHlMskA1hhTdk+LlYJtOlYt9v6dvszD2BGRqBL+iQK9Q==}
-    deprecated: Glob versions prior to v9 are no longer supported
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   global-dirs@3.0.1:
     resolution: {integrity: sha512-NBcGGFbBA9s1VzD41QXDG+3++t9Mn5t1FpLdhESY6oKY4gYTFpX4wO3sqGUa0Srjtbfj3szX0RnemmrVRUdULA==}
@@ -8686,10 +8687,12 @@ packages:
   tar@6.2.1:
     resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
     engines: {node: '>=10'}
+    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   tar@7.4.3:
     resolution: {integrity: sha512-5S7Va8hKfV7W5U6g3aYxXmlPoZVAwUMy9AOKyF2fVuZa2UD3qZjg578OrLRt8PcNN1PleVaL/5/yYATNL0ICUw==}
     engines: {node: '>=18'}
+    deprecated: Old versions of tar are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   terser-webpack-plugin@5.3.10:
     resolution: {integrity: sha512-BKFPWlPDndPs+NGGCr1U59t0XScL5317Y0UReNrHaw9/FwhPENlq6bfgs+4yPfyP51vqC1bQ4rp1EfXW5ZSH9w==}
@@ -9235,6 +9238,7 @@ packages:
   whatwg-encoding@2.0.0:
     resolution: {integrity: sha512-p41ogyeMUrw3jWclHWTQg1k05DSVXPLcVxRTYsXUk+ZooOCZLcoYgPZ/HL/D/N+uQPOtcp1me1WhBEaX02mhWg==}
     engines: {node: '>=12'}
+    deprecated: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 
   whatwg-mimetype@3.0.0:
     resolution: {integrity: sha512-nt+N2dzIutVRxARx1nghPKGv1xHikU7HKdfafKkLNLindmPU/ch3U31NOCGGA/dmPcmb1VlofO0vnKAcsm0o/Q==}
@@ -9403,14 +9407,14 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular-devkit/build-angular@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)':
+  '@angular-devkit/build-angular@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.1902.16
       '@angular-devkit/build-webpack': 0.1902.16(webpack-dev-server@5.2.2(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4)))(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4))
       '@angular-devkit/core': 19.2.16
-      '@angular/build': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(postcss@8.5.2)(stylus@0.64.0)(terser@5.39.0)(typescript@5.5.4)(yaml@2.5.1)
-      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+      '@angular/build': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(postcss@8.5.2)(stylus@0.64.0)(terser@5.39.0)(typescript@5.5.4)(yaml@2.5.1)
+      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       '@babel/core': 7.26.10
       '@babel/generator': 7.26.10
       '@babel/helper-annotate-as-pure': 7.25.9
@@ -9421,7 +9425,7 @@ snapshots:
       '@babel/preset-env': 7.26.9(@babel/core@7.26.10)
       '@babel/runtime': 7.26.10
       '@discoveryjs/json-ext': 0.6.3
-      '@ngtools/webpack': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(typescript@5.5.4)(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4))
+      '@ngtools/webpack': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(typescript@5.5.4)(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4))
       '@vitejs/plugin-basic-ssl': 1.2.0(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))
       ansi-colors: 4.1.3
       autoprefixer: 10.4.20(postcss@8.5.2)
@@ -9466,7 +9470,7 @@ snapshots:
       esbuild: 0.25.4
       jest: 29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4))
       jest-environment-jsdom: 29.7.0
-      ng-packagr: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
+      ng-packagr: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
     transitivePeerDependencies:
       - '@angular/compiler'
       - '@rspack/core'
@@ -9579,12 +9583,12 @@ snapshots:
       '@angular/core': 19.2.9(rxjs@7.8.2)(zone.js@0.14.7)
       tslib: 2.7.0
 
-  '@angular/build@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(postcss@8.5.2)(stylus@0.64.0)(terser@5.39.0)(typescript@5.5.4)(yaml@2.5.1)':
+  '@angular/build@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(postcss@8.5.2)(stylus@0.64.0)(terser@5.39.0)(typescript@5.5.4)(yaml@2.5.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.1902.16
-      '@angular/compiler': 19.2.9
-      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+      '@angular/compiler': 19.2.20
+      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       '@babel/core': 7.26.10
       '@babel/helper-annotate-as-pure': 7.25.9
       '@babel/helper-split-export-declaration': 7.24.7
@@ -9613,7 +9617,7 @@ snapshots:
     optionalDependencies:
       less: 4.2.2
       lmdb: 3.2.6
-      ng-packagr: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
+      ng-packagr: 18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4)
       postcss: 8.5.2
     transitivePeerDependencies:
       - '@types/node'
@@ -9666,9 +9670,9 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.7.0
 
-  '@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)':
+  '@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)':
     dependencies:
-      '@angular/compiler': 19.2.9
+      '@angular/compiler': 19.2.20
       '@babel/core': 7.26.9
       '@jridgewell/sourcemap-codec': 1.5.0
       chokidar: 4.0.3
@@ -9681,9 +9685,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler@19.2.9':
+  '@angular/compiler@19.2.20':
     dependencies:
-      tslib: 2.7.0
+      tslib: 2.8.1
 
   '@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)':
     dependencies:
@@ -9701,10 +9705,10 @@ snapshots:
 
   '@angular/language-service@19.2.9': {}
 
-  '@angular/platform-browser-dynamic@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.9)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))':
+  '@angular/platform-browser-dynamic@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.20)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))':
     dependencies:
       '@angular/common': 19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2)
-      '@angular/compiler': 19.2.9
+      '@angular/compiler': 19.2.20
       '@angular/core': 19.2.9(rxjs@7.8.2)(zone.js@0.14.7)
       '@angular/platform-browser': 19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))
       tslib: 2.7.0
@@ -11818,15 +11822,15 @@ snapshots:
   '@emnapi/core@1.3.0':
     dependencies:
       '@emnapi/wasi-threads': 1.0.1
-      tslib: 2.7.0
+      tslib: 2.8.1
 
   '@emnapi/runtime@1.2.0':
     dependencies:
-      tslib: 2.7.0
+      tslib: 2.8.1
 
   '@emnapi/wasi-threads@1.0.1':
     dependencies:
-      tslib: 2.7.0
+      tslib: 2.8.1
 
   '@esbuild/aix-ppc64@0.23.0':
     optional: true
@@ -12734,9 +12738,9 @@ snapshots:
       '@emnapi/runtime': 1.2.0
       '@tybys/wasm-util': 0.9.0
 
-  '@ngtools/webpack@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(typescript@5.5.4)(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4))':
+  '@ngtools/webpack@19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(typescript@5.5.4)(webpack@5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4))':
     dependencies:
-      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       typescript: 5.5.4
       webpack: 5.98.0(@swc/core@1.7.26(@swc/helpers@0.5.11))(esbuild@0.25.4)
 
@@ -12815,9 +12819,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@nx/angular@20.1.4(73jugj3amgxqdwu72epmtjgnwi)':
+  '@nx/angular@20.1.4(dxy4mbmryskj7is7qgmby7223q)':
     dependencies:
-      '@angular-devkit/build-angular': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
+      '@angular-devkit/build-angular': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
       '@angular-devkit/core': 19.2.16
       '@angular-devkit/schematics': 19.2.16
       '@module-federation/enhanced': 0.7.6(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.5.4)(webpack@5.94.0(@swc/core@1.7.26(@swc/helpers@0.5.11)))
@@ -13668,7 +13672,7 @@ snapshots:
 
   '@tybys/wasm-util@0.9.0':
     dependencies:
-      tslib: 2.7.0
+      tslib: 2.8.1
 
   '@types/babel__core@7.20.5':
     dependencies:
@@ -16928,12 +16932,12 @@ snapshots:
     optionalDependencies:
       jest-resolve: 29.7.0
 
-  jest-preset-angular@14.2.4(je5zex4w52jb6dm4zzg5zmtwcy):
+  jest-preset-angular@14.2.4(7mxmggv6yue2keovveeiw2rbr4):
     dependencies:
-      '@angular-devkit/build-angular': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(@angular/compiler@19.2.9)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
-      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+      '@angular-devkit/build-angular': 19.2.16(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(@angular/compiler@19.2.20)(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(jest-environment-jsdom@29.7.0)(jest@29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4)))(jiti@1.21.6)(ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4))(stylus@0.64.0)(typescript@5.5.4)(vite@6.2.7(@types/node@20.14.2)(jiti@1.21.6)(less@4.2.2)(sass@1.85.0)(stylus@0.64.0)(terser@5.39.0)(yaml@2.5.1))(yaml@2.5.1)
+      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       '@angular/core': 19.2.9(rxjs@7.8.2)(zone.js@0.14.7)
-      '@angular/platform-browser-dynamic': 19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.9)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))
+      '@angular/platform-browser-dynamic': 19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/compiler@19.2.20)(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(@angular/platform-browser@19.2.9(@angular/animations@19.2.9(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))(@angular/common@19.2.9(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7))(rxjs@7.8.2))(@angular/core@19.2.9(rxjs@7.8.2)(zone.js@0.14.7)))
       bs-logger: 0.2.6
       esbuild-wasm: 0.23.0
       jest: 29.7.0(@types/node@20.14.2)(ts-node@10.9.2(@swc/core@1.7.26(@swc/helpers@0.5.11))(@types/node@20.14.2)(typescript@5.5.4))
@@ -17293,7 +17297,7 @@ snapshots:
     dependencies:
       copy-anything: 2.0.6
       parse-node-version: 1.0.1
-      tslib: 2.7.0
+      tslib: 2.8.1
     optionalDependencies:
       errno: 0.1.8
       graceful-fs: 4.2.11
@@ -17321,7 +17325,7 @@ snapshots:
     dependencies:
       copy-anything: 2.0.6
       parse-node-version: 1.0.1
-      tslib: 2.8.1
+      tslib: 2.7.0
     optionalDependencies:
       errno: 0.1.8
       graceful-fs: 4.2.11
@@ -17744,9 +17748,9 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4):
+  ng-packagr@18.2.1(@angular/compiler-cli@19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4))(tslib@2.7.0)(typescript@5.5.4):
     dependencies:
-      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.9)(typescript@5.5.4)
+      '@angular/compiler-cli': 19.2.9(@angular/compiler@19.2.20)(typescript@5.5.4)
       '@rollup/plugin-json': 6.1.0(rollup@4.18.1)
       '@rollup/plugin-node-resolve': 15.2.3(rollup@4.18.1)
       '@rollup/wasm-node': 4.18.1
@@ -19055,7 +19059,7 @@ snapshots:
 
   rxjs@7.8.1:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.7.0
 
   rxjs@7.8.2:
     dependencies:
